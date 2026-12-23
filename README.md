@@ -26,10 +26,10 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 - Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
 - In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**).
 
-#### **Mechanism-Guided LoRA for Video Diffusion Transformers**
-*Independent Empirical Study* (`2026`) · [[Code](https://github.com/yrz750/video-lora-mechanism)]
+#### **Mechanism-Guided LoRA for Video Diffusion Transformers & Ego4D Data Pipeline**
+*Independent Empirical Study & Data Engineering* (`2026`) · [[LoRA Mechanism](https://github.com/yrz750/video-lora-mechanism)] · [[Ego4D→LTX Pipeline](https://github.com/yrz750/ego4d-ltx-pipeline)]
 - Investigated where target-domain adaptation utility and pretrained-generation drift reside across the 28 transformer blocks of **LTX-Video 2B**, using normalized activation drift, Base↔FT causal endpoint patching, $\sigma$-timestep decomposition, and evaluation-only LoRA gate attribution (224 attention projection modules, 5,600+ evaluations).
-- Established repeat-stable projection-level attribution rankings (utility $\rho = 0.902$, direct risk $\rho = 0.989$) pinpointing late self-attention `to_q` projections, and built a zero-leakage projection-filtered sparse LoRA training wrapper (29.36M → 0.524M trainable parameters).
+- Established repeat-stable projection-level attribution rankings (utility $\rho = 0.902$, direct risk $\rho = 0.989$) pinpointing late self-attention `to_q` projections, built a zero-leakage projection-filtered sparse LoRA wrapper (29.36M → 0.524M trainable parameters), and built a leakage-free FFmpeg data preparation pipeline for Ego4D FHO clips.
 
 #### **Variable-Stiffness Biomimetic Fin**
 *First-Listed Inventor* (`2026`)
