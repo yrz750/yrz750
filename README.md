@@ -3,6 +3,7 @@
 I’m pursuing a **B.Eng. in Robotics Engineering** at **Harbin Institute of Technology (HIT)** (`2025 – 2028`, expected) in the Honors Program in Robotics and Intelligent Equipment (Top 3%). I work with **Prof. Bo Huang’s group** at HIT’s **State Key Laboratory of Robotics and Systems** and collaborate remotely with the **Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences (CASIA)**.
 
 [![Email](https://img.shields.io/badge/Email-ruizheyang%40stu.hit.edu.cn-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:ruizheyang@stu.hit.edu.cn)
+[![Homepage](https://img.shields.io/badge/Academic-Homepage-176198?style=flat-square)](https://yrz750.github.io/)
 [![Location](https://img.shields.io/badge/Location-China-2D333B?style=flat-square)](#)
 [![Affiliation](https://img.shields.io/badge/HIT-Robotics%20Engineering-2D333B?style=flat-square)](#)
 
