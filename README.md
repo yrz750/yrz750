@@ -1,0 +1,69 @@
+## Ruizhe Yang
+
+Undergraduate student pursuing a **B.Eng. in Robotics Engineering** (Honors Program in Robotics and Intelligent Equipment, Top 3%) at **Harbin Institute of Technology (HIT)** (`2025 – 2029`), and a remote research collaborator with the **Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences (CASIA)**.
+
+[![Email](https://img.shields.io/badge/Email-2025211736%40stu.hit.edu.cn-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:2025211736@stu.hit.edu.cn)
+[![Location](https://img.shields.io/badge/Location-Harbin%2C%20China-2D333B?style=flat-square)](#)
+[![Affiliation](https://img.shields.io/badge/HIT-Robotics%20Engineering-2D333B?style=flat-square)](#)
+
+---
+
+### Research Interests
+
+- **Robot Learning from Egocentric Video** — extracting transferable scene dynamics and manipulation priors from human and robot videos.
+- **Bimanual Manipulation & World Action Models** — learning contact-aware representations and generalizable visuomotor policies.
+- **Robotic Mechanisms & Design** — parametric mechanical design, structural simulation, and bio-inspired actuation.
+
+---
+
+### Research & Selected Projects
+
+#### **EgoMIP — Scene Dynamics & Contact Priors for Robot Manipulation**
+*Remote Research Collaborator · Laboratory of Pattern Recognition, CASIA* (`Jun 2026 – Present`)
+- Designed and implemented a transformer that learns scene dynamics from both human and robot videos, using robot demonstrations for 2.5D contact trajectory and action supervision alongside frozen **DINOv3** visual targets.
+- Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
+- In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**). *(Manuscript under review)*
+
+#### **Variable-Stiffness Biomimetic Fin**
+*First-Listed Inventor* (`2026`)
+- Developed a flexible biomimetic fin with adjustable stiffness via coordinated multi-motor actuation. *(Chinese invention patent application submitted)*
+
+#### **Automated Drone Docking Station**
+*Mechanical Design Lead* (`2026`)
+- Modeled the docking station in **SOLIDWORKS** and simulated landings at 1 m/s; finite element analysis of the scissor-lift mechanism verified a peak von Mises stress of **72.9 MPa** (vs. ~400 MPa allowable stress).
+
+#### **Inferring Audience Votes from Elimination Results**
+*Team Lead & Modeler · COMAP MCM* (`2026`)
+- Built a Bayesian inference model estimating hidden viewer vote shares across 34 seasons, reproducing **93.8%** of historical eliminations.
+- Analyzed divergence between judges' scores and audience votes using **Random Forests** and **SHAP**, confirming feature ranking stability over 1,500 resamples.
+
+---
+
+### Technical Stack
+
+**Languages & ML**
+
+![Python](https://img.shields.io/badge/Python-2D333B?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-2D333B?style=flat-square&logo=c&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-2D333B?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-2D333B?style=flat-square&logo=pytorch&logoColor=white)
+
+**Engineering & Tools**
+
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-2D333B?style=flat-square)
+![FEA](https://img.shields.io/badge/FEA-2D333B?style=flat-square)
+![Git](https://img.shields.io/badge/Git-2D333B?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2D333B?style=flat-square&logo=linux&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-2D333B?style=flat-square&logo=latex&logoColor=white)
+
+---
+
+### Selected Honors & Awards
+
+| Year | Honor / Award | Organization |
+| :--- | :--- | :--- |
+| 2026 | **National Scholarship** | Ministry of Education, China |
+| 2026 | **First-Class People's Scholarship** | Harbin Institute of Technology |
+| 2026 | **First Prize (Shandong Division)**, CUMCM | China Society for Industrial and Applied Mathematics |
+| 2026 | **Silver Award**, Provincial College Student Innovation Competition | Shandong Province |
+| 2026 | **Honorable Mention**, Mathematical Contest in Modeling (MCM) | COMAP |
