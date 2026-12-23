@@ -26,6 +26,11 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 - Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
 - In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**).
 
+#### **Mechanism-Guided LoRA for Video Diffusion Transformers**
+*Independent Empirical Study* (`2026`) · [[Code](https://github.com/yrz750/video-lora-mechanism)]
+- Investigated where target-domain adaptation utility and pretrained-generation drift reside across the 28 transformer blocks of **LTX-Video 2B**, using normalized activation drift, Base↔FT causal endpoint patching, $\sigma$-timestep decomposition, and evaluation-only LoRA gate attribution (224 attention projection modules, 5,600+ evaluations).
+- Established repeat-stable projection-level attribution rankings (utility $\rho = 0.902$, direct risk $\rho = 0.989$) pinpointing late self-attention `to_q` projections, and built a zero-leakage projection-filtered sparse LoRA training wrapper (29.36M → 0.524M trainable parameters).
+
 #### **Variable-Stiffness Biomimetic Fin**
 *First-Listed Inventor* (`2026`)
 - Developed a flexible biomimetic fin with adjustable stiffness via coordinated multi-motor actuation. *(Chinese invention patent application submitted)*
