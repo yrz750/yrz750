@@ -21,7 +21,7 @@ Undergraduate student pursuing a **B.Eng. in Robotics Engineering** (Honors Prog
 #### **EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation**
 *Co-First Author (Equal Contribution) · CASIA (Laboratory of Pattern Recognition) & HIT* (`2026`)  
 Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhang, Zhicheng Wang†, Jian Xu†  
-[[Paper (PDF)](https://github.com/yrz750/EgoMIP/blob/main/paper/2611.40708v1.pdf)] · [[arXiv:2611.40708](https://arxiv.org/abs/2611.40708)] · [[alphaXiv](https://www.alphaxiv.org/abs/2611.40708)] · [[Code](https://github.com/yrz750/EgoMIP)] · [[Weights](https://github.com/yrz750/EgoMIP/releases/tag/v0.1.0)]
+[[Paper (PDF)](https://github.com/yrz750/wca-manipulation/blob/main/paper/2611.40708v1.pdf)] · [[arXiv:2611.40708](https://arxiv.org/abs/2611.40708)] · [[alphaXiv](https://www.alphaxiv.org/abs/2611.40708)] · [[Code](https://github.com/yrz750/wca-manipulation)] · [[Weights](https://github.com/yrz750/wca-manipulation/releases/tag/v0.1.0)]
 - Designed and implemented a unified World–Contact–Action (WCA) transformer that learns scene dynamics from human and robot videos, using robot demonstrations for 2.5D contact trajectory and action supervision alongside frozen **DINOv3** visual targets.
 - Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
 - In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**).
