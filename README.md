@@ -18,11 +18,11 @@ Undergraduate student pursuing a **B.Eng. in Robotics Engineering** (Honors Prog
 
 ### Research & Selected Projects
 
-#### **EgoMIP — Scene Dynamics & Contact Priors for Robot Manipulation**
-*Remote Research Collaborator · Laboratory of Pattern Recognition, CASIA* (`Jun 2026 – Present`)
-- Designed and implemented a transformer that learns scene dynamics from both human and robot videos, using robot demonstrations for 2.5D contact trajectory and action supervision alongside frozen **DINOv3** visual targets.
+#### **EgoMIP — Learning Multi-Level Interaction Priors for Robot Manipulation**
+*Remote Research Collaborator · Laboratory of Pattern Recognition, CASIA* (`Jun 2026 – Present`) · [[Code](https://github.com/yrz750/EgoMIP)] · [[arXiv:2611.40708](https://arxiv.org/abs/2611.40708)] · [[alphaXiv](https://www.alphaxiv.org/abs/2611.40708)] · [[Weights](https://github.com/yrz750/EgoMIP/releases/tag/v0.1.0)]
+- Designed and implemented a unified World–Contact–Action (WCA) transformer that learns scene dynamics from human and robot videos, using robot demonstrations for 2.5D contact trajectory and action supervision alongside frozen **DINOv3** visual targets.
 - Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
-- In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**). *(Manuscript under review)*
+- In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**).
 
 #### **Variable-Stiffness Biomimetic Fin**
 *First-Listed Inventor* (`2026`)
