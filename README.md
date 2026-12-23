@@ -3,7 +3,7 @@
 Undergraduate student pursuing a **B.Eng. in Robotics Engineering** (Honors Program in Robotics and Intelligent Equipment, Top 3%) at **Harbin Institute of Technology (HIT)** (`2025 – 2029`), and a remote research collaborator with the **Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences (CASIA)**.
 
 [![Email](https://img.shields.io/badge/Email-2025211736%40stu.hit.edu.cn-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:2025211736@stu.hit.edu.cn)
-[![Location](https://img.shields.io/badge/Location-Harbin%2C%20China-2D333B?style=flat-square)](#)
+[![Location](https://img.shields.io/badge/Location-China-2D333B?style=flat-square)](#)
 [![Affiliation](https://img.shields.io/badge/HIT-Robotics%20Engineering-2D333B?style=flat-square)](#)
 
 ---
