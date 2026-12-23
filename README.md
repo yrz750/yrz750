@@ -1,8 +1,8 @@
 ## Ruizhe Yang
 
-Undergraduate student pursuing a **B.Eng. in Robotics Engineering** (Honors Program in Robotics and Intelligent Equipment, Top 3%) at **Harbin Institute of Technology (HIT)** (`2025 – 2029`), and a remote research collaborator with the **Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences (CASIA)**.
+I’m pursuing a **B.Eng. in Robotics Engineering** at **Harbin Institute of Technology (HIT)** (`2025 – 2028`, expected) in the Honors Program in Robotics and Intelligent Equipment (Top 3%). I work with **Prof. Bo Huang’s group** at HIT’s **State Key Laboratory of Robotics and Systems** and collaborate remotely with the **Laboratory of Pattern Recognition, Institute of Automation, Chinese Academy of Sciences (CASIA)**.
 
-[![Email](https://img.shields.io/badge/Email-2025211736%40stu.hit.edu.cn-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:2025211736@stu.hit.edu.cn)
+[![Email](https://img.shields.io/badge/Email-ruizheyang%40stu.hit.edu.cn-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:ruizheyang@stu.hit.edu.cn)
 [![Location](https://img.shields.io/badge/Location-China-2D333B?style=flat-square)](#)
 [![Affiliation](https://img.shields.io/badge/HIT-Robotics%20Engineering-2D333B?style=flat-square)](#)
 
@@ -25,6 +25,12 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 - Designed and implemented a unified World–Contact–Action (WCA) transformer that learns scene dynamics from human and robot videos, using robot demonstrations for 2.5D contact trajectory and action supervision alongside frozen **DINOv3** visual targets.
 - Trained a single visuomotor policy on 27,071 robot demonstrations across 50 **RoboTwin 2.0** tasks, achieving **93.36%** (clean) and **93.34%** (randomized) average success over three seeds.
 - In a 10-task low-data study (~150 demos/task), incorporating task-matched human videos improved randomized-scene success from **60.2% to 68.4%** (**+8.2%**).
+
+#### **Dexterous Manipulation of Deformable Objects**
+*Prof. Bo Huang’s group, State Key Laboratory of Robotics and Systems, HIT* (`Sep 2026 – Present`)
+
+- I design the model architecture and develop methods to transfer manipulation priors from human videos to a dexterous robotic hand for dough kneading.
+- Our team uses tactile feedback and contact history to model how dough responds to repeated kneading.
 
 #### **Mechanism-Guided LoRA for Video Diffusion Transformers & Ego4D Data Pipeline**
 *Independent Empirical Study & Data Engineering* (`2026`) · [[LoRA Mechanism](https://github.com/yrz750/video-lora-mechanism)] · [[Ego4D→LTX Pipeline](https://github.com/yrz750/ego4d-ltx-pipeline)]
