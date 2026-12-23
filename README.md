@@ -39,10 +39,15 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 *Mechanical Design Lead* (`2026`)
 - Modeled the docking station in **SOLIDWORKS** and simulated landings at 1 m/s; finite element analysis of the scissor-lift mechanism verified a peak von Mises stress of **72.9 MPa** (vs. ~400 MPa allowable stress).
 
-#### **Inferring Audience Votes from Elimination Results**
-*Team Lead & Modeler · COMAP MCM* (`2026`)
-- Built a Bayesian inference model estimating hidden viewer vote shares across 34 seasons, reproducing **93.8%** of historical eliminations.
-- Analyzed divergence between judges' scores and audience votes using **Random Forests** and **SHAP**, confirming feature ranking stability over 1,500 resamples.
+#### **Microgrid Electricity Procurement Optimization under Forecast Uncertainty**
+*CUMCM 2026 · First Prize (Shandong Division)* (`2026`) · [[Code & Data](https://github.com/yrz750/microgrid-procurement-optimization)] · [[Paper (PDF)](https://github.com/yrz750/microgrid-procurement-optimization/blob/main/paper/CUMCM_2026_Microgrid_Optimization.pdf)]
+- Formulated 144-slot deterministic and adjustable robust 4-objective **MILP (`HiGHS`)** models for grid procurement and battery storage scheduling (-26.90% cost vs. no-storage; -24.24% peak power under ±10% PV uncertainty).
+- Built causal weekly-refitted **LightGBM** quantile residual forecasters, paired 48-hour scenario banks, and 24-hour rolling intraday MILP with **Shapley (SHAP)** update-hour attribution (-7.77% annual cost, -70.12% emergency procurement; 1.40M–1.45M CNY/yr intraday savings).
+
+#### **Balancing Judges and Fans: An Entropy Approach**
+*Team Lead & Modeler · COMAP MCM 2026 (Honorable Mention)* (`2026`) · [[Paper & Summary](https://github.com/yrz750/dwts-entropy-vote-inference)] · [[PDF](https://github.com/yrz750/dwts-entropy-vote-inference/blob/main/paper/MCM_2026_Problem_C_Team_2632592.pdf)]
+- Built an Entropy-Regularized Bayesian Constraint Manifold (**ER-BCM**) with Hit-and-Run MCMC sampling, reproducing **93.8%** of historical eliminations across 34 seasons.
+- Audited scoring rules via **GRA** & **EWM-TOPSIS** (0.887 closeness), decomposed stakeholder drivers via **SEM/CFA** + **Random Forest / SHAP** (stable over 1,500 resamples), and validated an adaptive fusion rule (**AESF**) via 5,000-contestant Monte Carlo stress tests.
 
 ---
 
