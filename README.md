@@ -33,6 +33,12 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 - I design the model architecture and develop methods to transfer manipulation priors from human videos to a dexterous robotic hand for dough kneading.
 - Our team uses tactile feedback and contact history to model how dough responds to repeated kneading.
 
+#### **[Fast-RUA on A100 GPUs and Corrective Actions in Robot Manipulation](https://github.com/yrz750/fast-rua-a100)**
+*Independent evaluation and engineering study* (`Dec 2026`) · [Results](https://github.com/yrz750/fast-rua-a100/blob/main/data/libero.csv) · [Paired evaluator](https://github.com/yrz750/fast-rua-a100/blob/main/compare.py) · [Original paper](https://arxiv.org/abs/2612.06021)
+
+- Served the released Fast-RUA-27B-RL checkpoint on NVIDIA A100 GPUs using vLLM and two-way tensor parallelism. It completed **71 of 80 LIBERO episodes** successfully across 40 tasks and two seeds.
+- Built a LIBERO-PRO testbed to compare corrective actions with continuing the original plan from the same state. The evaluator tracks both failures prevented and new failures introduced by intervention.
+
 #### **Mechanism-Guided LoRA for Video Diffusion Transformers & Ego4D Data Pipeline**
 *Independent Empirical Study & Data Engineering* (`2026`) · [[LoRA Mechanism](https://github.com/yrz750/video-lora-mechanism)] · [[Ego4D→LTX Pipeline](https://github.com/yrz750/ego4d-ltx-pipeline)]
 - Investigated where target-domain adaptation utility and pretrained-generation drift reside across the 28 transformer blocks of **LTX-Video 2B**, using normalized activation drift, Base↔FT causal endpoint patching, $\sigma$-timestep decomposition, and evaluation-only LoRA gate attribution (224 attention projection modules, 5,600+ evaluations).
@@ -59,6 +65,8 @@ Bowen Yang\*, **Ruizhe Yang\***, Xinke Lyu, Zhongzhong Liu, Xin Qiu, Xu-Yao Zhan
 ---
 
 ### Technical Stack
+
+I’ve debugged a Franka robotic arm and a second-generation Sharpa dexterous hand. I’ve also run distributed training jobs on 16 and 32 GPUs.
 
 **Languages & ML**
 
